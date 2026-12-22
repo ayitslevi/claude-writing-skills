@@ -1,0 +1,7 @@
+{
+  "name": "ayitslevi",
+  "owner": { "name": "Levi" },
+  "plugins": [
+    { "name": "levi-writing-desk", "source": "./", "description": "12 writing skills that use only your facts" }
+  ]
+}

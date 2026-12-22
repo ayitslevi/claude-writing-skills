@@ -1,0 +1,10 @@
+{
+  "name": "levi-writing-desk",
+  "version": "1.0.0",
+  "description": "12 writing skills that use only your facts",
+  "author": { "name": "Levi", "url": "https://x.com/AyitsLevi" },
+  "homepage": "https://levitheblue.gumroad.com/l/claude-writing-desk",
+  "repository": "https://github.com/ayitslevi/claude-writing-skills",
+  "license": "MIT",
+  "keywords": ["writing", "copywriting", "linkedin", "email", "fact-check", "ai-slop"]
+}
