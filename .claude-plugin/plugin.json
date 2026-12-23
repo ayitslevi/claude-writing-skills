@@ -1,12 +1,12 @@
 {
   "name": "levi-writing-desk",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "12 writing skills for emails, posts, pages and replies. They use only the facts you give and mark what is missing.",
   "author": {
     "name": "Levi",
     "url": "https://x.com/AyitsLevi"
   },
-  "homepage": "https://levitheblue.gumroad.com/l/claude-writing-desk",
+  "homepage": "https://levitheblue.gumroad.com/l/claude-writing-desk?utm_source=claude_directory",
   "repository": "https://github.com/ayitslevi/claude-writing-skills",
   "license": "MIT",
   "keywords": [
@@ -17,5 +17,8 @@
     "fact-check",
     "ai-slop"
   ],
-  "displayName": "Levi Writing Desk"
+  "displayName": "Levi Writing Desk",
+  "supportUrl": "https://github.com/ayitslevi/claude-writing-skills/issues",
+  "privacyPolicyUrl": "https://github.com/ayitslevi/claude-writing-skills#privacy",
+  "documentationUrl": "https://github.com/ayitslevi/claude-writing-skills#readme"
 }

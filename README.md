@@ -53,7 +53,7 @@ Ask in plain words. Claude picks the skill.
 - **A skill doesn't start.** Name it: "Use the client-reply skill."
 - **Too many `[FACT NEEDED]` gaps.** Start with `brief-builder`. It asks for what the draft needs.
 - **It still sounds generic.** Run `voice-finder` on three things you wrote yourself, then paste the profile with your next request.
-- **Anything else, including security.** Open an issue at https://github.com/ayitslevi/claude-writing-skills/issues.
+- **Anything else, including security.** Open an issue at https://github.com/ayitslevi/claude-writing-skills/issues
 
 ## Privacy
 
