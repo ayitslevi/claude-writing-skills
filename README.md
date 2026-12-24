@@ -2,8 +2,6 @@
 
 12 free skills that make Claude write from your facts. When a fact is missing, Claude writes `[FACT NEEDED]` and leaves the gap for you.
 
-![AI Tell Audit flags 19 of 24 sentences](assets/audit.png)
-
 We asked Claude (Opus 5.6) for a LinkedIn post, then ran `ai-tell-audit` on it. It flagged 19 of its own 24 sentences. One run, 22 December 2026.
 
 ## Install
